@@ -42,8 +42,8 @@ Check out my repositories to explore my work.
 <h2>GitHub Overview</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=karimnagyfrere-hub&show_icons=true&theme=github_dark&hide_border=true" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karimnagyfrere-hub&layout=compact&theme=github_dark&hide_border=true" height="165">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=karimnagyfrere-hub&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=karimnagyfrere-hub&layout=compact&theme=github_dark&hide_border=true" height="165">
 </p>
 
 <h2>Connect With Me</h2>
